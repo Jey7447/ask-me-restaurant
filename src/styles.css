@@ -25,3 +25,29 @@ html{scroll-padding-top:86px}
 .quick-add-disabled,.quick-add-disabled:hover{background:#f2e8dc;color:#8c6459;box-shadow:0 3px 12px #21180d20;opacity:1;border:1px solid #e4d4c4}
 .food-meta .status-off{background:#f4e6dc;padding:4px 7px;border-radius:2px;font-weight:700;color:#a34835}
 @media(max-width:720px){html{scroll-padding-top:70px}#menu,#story,#visit{scroll-margin-top:78px}}
+
+
+/* Finish pass: image resilience, sharper hierarchy and accessible interaction states. */
+:root{--paper:#f8f4ed;--ink:#2d2924;--muted:#82796e;--red:#c94735;--green:#547c5d;--line:#e8e0d5}
+:focus-visible{outline:3px solid #c94735!important;outline-offset:3px}
+.site-header{background:rgba(251,248,242,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .2s}
+.cart-button{box-shadow:0 5px 14px #9c38251c}
+.cart-button:hover{background:#ad3829;transform:translateY(-1px)}
+.hero-image,.interlude-image,.visit-photo,.food-image{background:#eee5d8}
+.hero-image>img,.interlude-image img,.visit-photo img,.food-image>img,.cart-line>img,.availability-row img{object-position:center}
+.food-image{aspect-ratio:4/3;height:auto;min-height:160px}
+.food-card{border-radius:4px;overflow:hidden}
+.food-info{padding:17px 16px 18px}
+.food-title-row h3{letter-spacing:-.2px}
+.food-tag{border-radius:2px;box-shadow:0 3px 12px #20160e1a}
+.quick-add{border-radius:3px;width:auto;height:34px;min-width:38px}
+.unavailable-cover{backdrop-filter:blur(2px)}
+.section-heading h2,.interlude h2,.visit-card h2{letter-spacing:-1.3px}
+.primary-button,.light-button,.cart-button,.subtle-button,.category-tabs button,.quick-add{transition:transform .18s ease,background .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease}
+.primary-button:active,.cart-button:active,.light-button:active{transform:translateY(1px)}
+.search-field:focus-within{border-color:var(--red)}
+.drawer,.modal{box-shadow:0 24px 80px #21180d25}
+.drawer-head h2,.modal h2{letter-spacing:-.6px}
+@media(min-width:1200px){.menu-grid{gap:24px}.food-image{min-height:205px}.food-info{padding:18px 17px 19px}}
+@media(max-width:720px){.food-image{min-height:132px}.food-info{padding:12px 10px 14px}.site-header{box-shadow:0 5px 18px #2d21120d}.hero-image{border-radius:3px;overflow:visible}.hero-image>img{border-radius:3px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
