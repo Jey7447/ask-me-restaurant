@@ -21,7 +21,6 @@ export default function App(){
  const cycleStatus=(id:string)=>{const seq=['New','Confirmed','Preparing','Ready','Completed'];setOrders(c=>c.map(o=>o.id===id?{...o,status:seq[(seq.indexOf(o.status)+1)%seq.length]}:o))}
  const setAvailability=(id:number,a:Availability)=>setMenu(c=>c.map(i=>i.id===id?{...i,availability:a}:i))
  useEffect(()=>{const syncRoute=()=>setAdminOpen(window.location.pathname==='/admin');window.addEventListener('popstate',syncRoute);return()=>window.removeEventListener('popstate',syncRoute)},[])
- const goAdmin=()=>{window.history.pushState({},'', '/admin');setAdminOpen(true);window.scrollTo(0,0)}
  const goStorefront=()=>{window.history.pushState({},'', '/');setAdminOpen(false);window.scrollTo(0,0)}
  return <div className={adminOpen?'app-shell admin-page-mode':'app-shell'}>
  <div className="topline"><span>GOOD FOOD. GOOD COMPANY.</span><span>JOS, NIGERIA <span className="dot">•</span> INDOOR & OUTDOOR SERVICE</span></div>
