@@ -34,3 +34,12 @@ Restaurant contact details supplied during discovery:
 - 09036869736 / 07088346606
 
 Before launch, confirm menu, prices, hours, delivery coverage and process, order recipient, cancellation policy, data handling, and domain/hosting ownership.
+
+## Separate staff page
+
+- Customer storefront: `/`
+- Restaurant team workspace: `/admin`
+
+The admin workspace is a separate full-page route and is not displayed as an overlay or linked from the customer header. The demo route has no authentication; do not use it with real customer or sales data. A production version must add protected staff sign-in and role-based access before launch.
+
+See [IMAGE_CREDITS.md](./IMAGE_CREDITS.md) for temporary menu-photo sources and reuse notes. Replace illustrative imagery with restaurant-approved photos before production.
